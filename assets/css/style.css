@@ -1,0 +1,112 @@
+body {
+  padding-top: 70px;
+  /* navbar space */
+  /*background: #e9f7f9;*/
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+nav.navbar {
+  background: #374151;
+  box-shadow: 0 3px 8px rgb(26 188 156 / 0.4);
+}
+
+nav.navbar .navbar-brand,
+nav.navbar .nav-link {
+  color: #fff !important;
+  font-weight: 600;
+}
+
+nav.navbar .nav-link.active,
+nav.navbar .nav-link:hover {
+  color: #374151 !important;
+  background: #fff;
+  border-radius: 0.25rem;
+  transition: all 0.3s ease;
+}
+
+.dropdown-item.active,
+.dropdown-item:active {
+  background-color: #374151;
+}
+
+.card {
+  border-radius: 0.75rem;
+  box-shadow: 0 6px 20px rgb(0 0 0 / 0.1);
+  /*margin-bottom: 1.5rem;*/
+}
+
+.card-body {
+  padding: 1rem 1.5rem;
+}
+
+h3 {
+  font-weight: 700;
+  color: #117864;
+}
+
+.card-header.text-white {
+  background-color: #374151;
+}
+
+/* Modal header backgrounds */
+.modal-header {
+  background-color: #374151;
+  color: white;
+}
+
+.modal-header.bg-success {
+  background-color: #16a085;
+  color: white;
+}
+
+.modal-header.bg-warning {
+  background-color: #f39c12;
+  color: #212529;
+}
+
+.modal-content {
+  border-radius: 0.75rem;
+  box-shadow: 0 8px 30px rgb(0 0 0 / 0.15);
+}
+
+.modal-body label {
+  font-weight: 600;
+}
+
+.modal-body input,
+.modal-body select,
+.modal-body textarea {
+  border-radius: 0.4rem;
+  box-shadow: none !important;
+  border: 1.5px solid #ccc;
+  transition: border-color 0.3s ease;
+}
+
+.modal-body input:focus,
+.modal-body select:focus,
+.modal-body textarea:focus {
+  border-color: #16a085;
+  box-shadow: 0 0 8px rgba(22, 160, 133, 0.4);
+  outline: none;
+}
+
+/* Footer */
+footer.footer {
+  padding: 1.5rem 0;
+  background: #374151;
+  color: #e0f7f5;
+  text-align: center;
+  margin-top: 1rem;
+  font-weight: 500;
+}
+
+.btn-group-nowrap {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 0.4rem;
+  white-space: nowrap;
+}
+
+.btn {
+  white-space: nowrap;
+}

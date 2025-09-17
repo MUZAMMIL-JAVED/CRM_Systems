@@ -1,0 +1,81 @@
+[18-Jul-2025 14:57:01 Asia/Karachi] Worker ID: 1 - Task ID: 34 - Is Assigned: No
+[18-Jul-2025 14:57:49 Asia/Karachi] Session User ID: 1
+[18-Jul-2025 14:57:49 Asia/Karachi] Task ID: 34
+[18-Jul-2025 14:57:49 Asia/Karachi] Worker ID: 1 - Task ID: 34 - Is Assigned: No
+[18-Jul-2025 14:58:08 Asia/Karachi] Session User ID: 1
+[18-Jul-2025 14:58:08 Asia/Karachi] Task ID: 34
+[18-Jul-2025 14:58:08 Asia/Karachi] Worker ID: 1 - Task ID: 34 - Is Assigned: No
+[18-Jul-2025 15:04:06 Asia/Karachi] Session User ID: 1
+[18-Jul-2025 15:04:06 Asia/Karachi] Task ID: 36
+[18-Jul-2025 15:04:16 Asia/Karachi] Session User ID: 1
+[18-Jul-2025 15:04:16 Asia/Karachi] Task ID: 36
+[18-Jul-2025 15:04:19 Asia/Karachi] Session User ID: 1
+[18-Jul-2025 15:04:19 Asia/Karachi] Task ID: 36
+[18-Jul-2025 15:05:55 Asia/Karachi] Session User ID: 1
+[18-Jul-2025 15:05:55 Asia/Karachi] Task ID: 36
+[18-Jul-2025 15:06:02 Asia/Karachi] Session User ID: 1
+[18-Jul-2025 15:06:02 Asia/Karachi] Task ID: 36
+[18-Jul-2025 15:06:17 Asia/Karachi] Session User ID: 1
+[18-Jul-2025 15:06:17 Asia/Karachi] Task ID: 36
+[18-Jul-2025 15:08:47 Asia/Karachi] Session User ID: 1
+[18-Jul-2025 15:08:47 Asia/Karachi] Task ID: 36
+[18-Jul-2025 15:08:58 Asia/Karachi] Session User ID: 1
+[18-Jul-2025 15:08:58 Asia/Karachi] Task ID: 36
+[18-Jul-2025 15:09:07 Asia/Karachi] Session User ID: 1
+[18-Jul-2025 15:09:07 Asia/Karachi] Task ID: 36
+[18-Jul-2025 15:11:10 Asia/Karachi] Session User ID: 1
+[18-Jul-2025 15:11:10 Asia/Karachi] Task ID: 37
+[18-Jul-2025 15:13:07 Asia/Karachi] Session User ID: 1
+[18-Jul-2025 15:13:07 Asia/Karachi] Task ID: 37
+[18-Jul-2025 15:14:39 Asia/Karachi] Session User ID: 7
+[18-Jul-2025 15:14:39 Asia/Karachi] Task ID: 37
+[18-Jul-2025 15:14:53 Asia/Karachi] Session User ID: 7
+[18-Jul-2025 15:14:53 Asia/Karachi] Task ID: 37
+[18-Jul-2025 15:15:20 Asia/Karachi] Session User ID: 1
+[18-Jul-2025 15:15:20 Asia/Karachi] Task ID: 37
+[18-Jul-2025 15:15:38 Asia/Karachi] Session User ID: 1
+[18-Jul-2025 15:15:38 Asia/Karachi] Task ID: 37
+[18-Jul-2025 15:15:47 Asia/Karachi] Session User ID: 1
+[18-Jul-2025 15:15:47 Asia/Karachi] Task ID: 37
+[18-Jul-2025 15:16:26 Asia/Karachi] Session User ID: 1
+[18-Jul-2025 15:16:26 Asia/Karachi] Task ID: 38
+[18-Jul-2025 15:16:39 Asia/Karachi] Session User ID: 1
+[18-Jul-2025 15:16:39 Asia/Karachi] Task ID: 38
+[18-Jul-2025 15:48:59 Asia/Karachi] PHP Notice:  Array to string conversion in /home/zeet28183418/public_html/crm_system/includes/api/tasks_api.php on line 316
+[18-Jul-2025 16:01:42 Asia/Karachi] PHP Notice:  Array to string conversion in /home/zeet28183418/public_html/crm_system/includes/api/tasks_api.php on line 316
+[18-Jul-2025 16:01:42 Asia/Karachi] PHP Notice:  Array to string conversion in /home/zeet28183418/public_html/crm_system/includes/api/tasks_api.php on line 316
+[18-Jul-2025 16:01:42 Asia/Karachi] PHP Notice:  Array to string conversion in /home/zeet28183418/public_html/crm_system/includes/api/tasks_api.php on line 316
+[18-Jul-2025 16:01:42 Asia/Karachi] PHP Notice:  Array to string conversion in /home/zeet28183418/public_html/crm_system/includes/api/tasks_api.php on line 316
+[18-Jul-2025 16:05:53 Asia/Karachi] PHP Notice:  Array to string conversion in /home/zeet28183418/public_html/crm_system/includes/api/tasks_api.php on line 316
+[18-Jul-2025 16:05:53 Asia/Karachi] PHP Notice:  Array to string conversion in /home/zeet28183418/public_html/crm_system/includes/api/tasks_api.php on line 316
+[18-Jul-2025 16:05:53 Asia/Karachi] PHP Notice:  Array to string conversion in /home/zeet28183418/public_html/crm_system/includes/api/tasks_api.php on line 316
+[18-Jul-2025 16:05:53 Asia/Karachi] PHP Notice:  Array to string conversion in /home/zeet28183418/public_html/crm_system/includes/api/tasks_api.php on line 316
+[18-Jul-2025 16:13:58 Asia/Karachi] PHP Notice:  Array to string conversion in /home/zeet28183418/public_html/crm_system/includes/api/tasks_api.php on line 316
+[18-Jul-2025 16:15:41 Asia/Karachi] PHP Notice:  Array to string conversion in /home/zeet28183418/public_html/crm_system/includes/api/tasks_api.php on line 316
+[18-Jul-2025 16:24:24 Asia/Karachi] PHP Notice:  Array to string conversion in /home/zeet28183418/public_html/crm_system/includes/api/tasks_api.php on line 316
+[18-Jul-2025 16:24:32 Asia/Karachi] PHP Notice:  Array to string conversion in /home/zeet28183418/public_html/crm_system/includes/api/tasks_api.php on line 316
+[18-Jul-2025 16:24:37 Asia/Karachi] PHP Notice:  Array to string conversion in /home/zeet28183418/public_html/crm_system/includes/api/tasks_api.php on line 316
+[18-Jul-2025 16:24:38 Asia/Karachi] PHP Notice:  Array to string conversion in /home/zeet28183418/public_html/crm_system/includes/api/tasks_api.php on line 316
+[18-Jul-2025 16:24:39 Asia/Karachi] PHP Notice:  Array to string conversion in /home/zeet28183418/public_html/crm_system/includes/api/tasks_api.php on line 316
+[18-Jul-2025 16:24:39 Asia/Karachi] PHP Notice:  Array to string conversion in /home/zeet28183418/public_html/crm_system/includes/api/tasks_api.php on line 316
+[18-Jul-2025 16:24:39 Asia/Karachi] PHP Notice:  Array to string conversion in /home/zeet28183418/public_html/crm_system/includes/api/tasks_api.php on line 316
+[18-Jul-2025 16:24:39 Asia/Karachi] PHP Notice:  Array to string conversion in /home/zeet28183418/public_html/crm_system/includes/api/tasks_api.php on line 316
+[18-Jul-2025 16:24:40 Asia/Karachi] PHP Notice:  Array to string conversion in /home/zeet28183418/public_html/crm_system/includes/api/tasks_api.php on line 316
+[18-Jul-2025 16:24:40 Asia/Karachi] PHP Notice:  Array to string conversion in /home/zeet28183418/public_html/crm_system/includes/api/tasks_api.php on line 316
+[18-Jul-2025 16:24:40 Asia/Karachi] PHP Notice:  Array to string conversion in /home/zeet28183418/public_html/crm_system/includes/api/tasks_api.php on line 316
+[18-Jul-2025 16:24:40 Asia/Karachi] PHP Notice:  Array to string conversion in /home/zeet28183418/public_html/crm_system/includes/api/tasks_api.php on line 316
+[18-Jul-2025 16:24:41 Asia/Karachi] PHP Notice:  Array to string conversion in /home/zeet28183418/public_html/crm_system/includes/api/tasks_api.php on line 316
+[18-Jul-2025 16:24:49 Asia/Karachi] PHP Notice:  Array to string conversion in /home/zeet28183418/public_html/crm_system/includes/api/tasks_api.php on line 316
+[18-Jul-2025 16:24:53 Asia/Karachi] PHP Notice:  Array to string conversion in /home/zeet28183418/public_html/crm_system/includes/api/tasks_api.php on line 316
+[18-Jul-2025 16:25:09 Asia/Karachi] PHP Notice:  Array to string conversion in /home/zeet28183418/public_html/crm_system/includes/api/tasks_api.php on line 316
+[18-Jul-2025 16:25:13 Asia/Karachi] PHP Notice:  Array to string conversion in /home/zeet28183418/public_html/crm_system/includes/api/tasks_api.php on line 316
+[18-Jul-2025 16:25:13 Asia/Karachi] PHP Notice:  Array to string conversion in /home/zeet28183418/public_html/crm_system/includes/api/tasks_api.php on line 316
+[18-Jul-2025 16:25:14 Asia/Karachi] PHP Notice:  Array to string conversion in /home/zeet28183418/public_html/crm_system/includes/api/tasks_api.php on line 316
+[18-Jul-2025 16:25:14 Asia/Karachi] PHP Notice:  Array to string conversion in /home/zeet28183418/public_html/crm_system/includes/api/tasks_api.php on line 316
+[18-Jul-2025 16:25:14 Asia/Karachi] PHP Notice:  Array to string conversion in /home/zeet28183418/public_html/crm_system/includes/api/tasks_api.php on line 316
+[18-Jul-2025 16:25:14 Asia/Karachi] PHP Notice:  Array to string conversion in /home/zeet28183418/public_html/crm_system/includes/api/tasks_api.php on line 316
+[18-Jul-2025 16:25:18 Asia/Karachi] PHP Notice:  Array to string conversion in /home/zeet28183418/public_html/crm_system/includes/api/tasks_api.php on line 316
+[18-Jul-2025 16:25:21 Asia/Karachi] PHP Notice:  Array to string conversion in /home/zeet28183418/public_html/crm_system/includes/api/tasks_api.php on line 316
+[18-Jul-2025 16:25:21 Asia/Karachi] PHP Notice:  Array to string conversion in /home/zeet28183418/public_html/crm_system/includes/api/tasks_api.php on line 316
+[18-Jul-2025 16:25:21 Asia/Karachi] PHP Notice:  Array to string conversion in /home/zeet28183418/public_html/crm_system/includes/api/tasks_api.php on line 316
+[18-Jul-2025 16:25:22 Asia/Karachi] PHP Notice:  Array to string conversion in /home/zeet28183418/public_html/crm_system/includes/api/tasks_api.php on line 316
